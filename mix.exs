@@ -5,7 +5,7 @@ defmodule HiddenCell.MixProject do
     [
       app: :hidden_cell,
       version: "0.1.0",
-      elixir: "~> 1.13",
+      elixir: "~> 1.14",
       start_permanent: Mix.env() == :prod,
       deps: deps()
     ]
@@ -22,7 +22,7 @@ defmodule HiddenCell.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:kino, "~> 0.7.0"}
+      {:kino, "~> 0.19.0"}
     ]
   end
 end

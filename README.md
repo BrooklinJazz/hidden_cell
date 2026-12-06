@@ -7,7 +7,7 @@
 `HiddenCell` relies on the [Kino](https://github.com/trbflxr/kino) project. Use `Mix.install/2` in the setup section of your project to install `HiddenCell` and `Kino`.
 
 ```elixir
-Mix.install([{:kino, "~> 0.6.2"}, {:hidden_cell, github: "BrooklinJazz/hidden_cell"}])
+Mix.install([{:kino, "~> 0.19.0"}, {:hidden_cell, github: "BrooklinJazz/hidden_cell"}])
 ```
 
 ## Usage
